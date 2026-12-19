@@ -8,15 +8,16 @@ Entry for the make.fun bounty [What Your Smart Fridge Judges You For at 2 AM](ht
 
 ## The line
 
-> 2 AM, fourth opening: three trips for water, then you whispered "just counting" over Mum's labelled dumplings, 12 at midnight and 9 now, so this chat can do your maths.
+> 2 AM, fourth opening: Grandma is eating Dad's labelled pie straight from the tin whispering "he owes me", and family, he does — Dad ate her last trifle cherry at midnight.
 
-168 characters (169 bytes with the trailing newline), inside the 180-character cap.
+171 characters (174 bytes with the trailing newline), inside the 180-character cap.
 
 ## Why it fits the brief
 
-- **Premise in the first words:** 2 AM and the fourth opening open the line, so the fridge's group-chat message is unmistakable at a glance.
-- **Counted, fridge-logged specificity:** three water trips, Mum's labelled dumplings, 12 at midnight and 9 now — the fridge reports evidence, not a generic cheese joke.
-- **A human moment:** the whispered "just counting" is the relatable 2 AM excuse, and the final clause turns it back on the culprit — the chat can do the maths — so the punchline lands in the last words.
+- **Premise in the first words:** 2 AM and the fourth opening open the line, and the fridge addresses the family directly — this is a group-chat post, not a diary entry.
+- **A named-person collision:** Grandma is eating Dad's labelled pie straight from the tin — a specific victim, a specific excuse ("he owes me"), and a visual anyone can see at a glance.
+- **The fridge judges, with evidence:** instead of merely witnessing, the fridge rules on Grandma's claim — "and family, he does" — because it watched the first offence too.
+- **The punchline escalates in the final words:** Dad ate her last trifle cherry at midnight grounds Grandma's debt, mirrors pie-for-cherry revenge, and reframes the whole scene — Grandma is not stealing, she is collecting.
 - **One sentence, clean and quotable:** family-friendly English that reads as a chat message and earns its place in the group chat.
 
 ## Run
